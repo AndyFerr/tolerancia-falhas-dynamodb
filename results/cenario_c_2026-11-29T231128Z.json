@@ -1,0 +1,111 @@
+{
+  "schema_version": "4.0",
+  "cenario": "C",
+  "execucao_id": "c-2026-11-29T231128Z",
+  "inicio": "2026-11-29T23:11:28.697Z",
+  "fim": "2026-11-29T23:14:27.098Z",
+  "duracao_s": 178.4,
+  "status": "concluido",
+  "parametros": {
+    "tabela": "Estoque",
+    "produto_id": "prod-042",
+    "quantidade_inicial": 100,
+    "processos": 2,
+    "vendas_por_processo": 50,
+    "rodadas": 5,
+    "janela_s": 0.02
+  },
+  "metricas": {
+    "modos": {
+      "sem_condicao": {
+        "vendas_confirmadas": 500,
+        "quantidade_esperada": 0,
+        "quantidade_final": 242,
+        "sobrevendas": 242,
+        "conflitos_detectados": 0,
+        "por_rodada": [
+          {
+            "vendas_confirmadas": 100,
+            "quantidade_esperada": 0,
+            "quantidade_final": 49,
+            "sobrevendas": 49,
+            "conflitos_detectados": 0
+          },
+          {
+            "vendas_confirmadas": 100,
+            "quantidade_esperada": 0,
+            "quantidade_final": 48,
+            "sobrevendas": 48,
+            "conflitos_detectados": 0
+          },
+          {
+            "vendas_confirmadas": 100,
+            "quantidade_esperada": 0,
+            "quantidade_final": 48,
+            "sobrevendas": 48,
+            "conflitos_detectados": 0
+          },
+          {
+            "vendas_confirmadas": 100,
+            "quantidade_esperada": 0,
+            "quantidade_final": 48,
+            "sobrevendas": 48,
+            "conflitos_detectados": 0
+          },
+          {
+            "vendas_confirmadas": 100,
+            "quantidade_esperada": 0,
+            "quantidade_final": 49,
+            "sobrevendas": 49,
+            "conflitos_detectados": 0
+          }
+        ]
+      },
+      "com_condicao": {
+        "vendas_confirmadas": 259,
+        "quantidade_esperada": 241,
+        "quantidade_final": 241,
+        "sobrevendas": 0,
+        "conflitos_detectados": 241,
+        "por_rodada": [
+          {
+            "vendas_confirmadas": 51,
+            "quantidade_esperada": 49,
+            "quantidade_final": 49,
+            "sobrevendas": 0,
+            "conflitos_detectados": 49
+          },
+          {
+            "vendas_confirmadas": 53,
+            "quantidade_esperada": 47,
+            "quantidade_final": 47,
+            "sobrevendas": 0,
+            "conflitos_detectados": 47
+          },
+          {
+            "vendas_confirmadas": 54,
+            "quantidade_esperada": 46,
+            "quantidade_final": 46,
+            "sobrevendas": 0,
+            "conflitos_detectados": 46
+          },
+          {
+            "vendas_confirmadas": 50,
+            "quantidade_esperada": 50,
+            "quantidade_final": 50,
+            "sobrevendas": 0,
+            "conflitos_detectados": 50
+          },
+          {
+            "vendas_confirmadas": 51,
+            "quantidade_esperada": 49,
+            "quantidade_final": 49,
+            "sobrevendas": 0,
+            "conflitos_detectados": 49
+          }
+        ]
+      }
+    }
+  },
+  "erro": null
+}
